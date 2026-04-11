@@ -1,6 +1,5 @@
 __pycache__/
 *.pyc
-.env
 .ipynb_checkpoints/
 .DS_Store
 
@@ -14,3 +13,5 @@ inventory_optimization_results.csv
 frontend/.next/
 frontend/node_modules/
 frontend/.vercel/
+config.bat
+node_modules
